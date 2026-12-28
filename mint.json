@@ -33,8 +33,15 @@
       "group": "Terms & Agreement",
       "pages": [
         "essentials/user-agreement",
-        "private-policy"
+        "privacy-policy"
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/private-policy",
+      "destination": "/privacy-policy",
+      "permanent": true
     }
   ],
   "footerSocials": {}
